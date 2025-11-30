@@ -1,0 +1,5 @@
+{
+  "name": "Veo Christmas Animator",
+  "description": "Animate your photos into magical Christmas videos using Google's Veo model.",
+  "requestFramePermissions": []
+}
